@@ -1,0 +1,17 @@
+body {
+  background-color: #f8f9fa;
+}
+
+.page-title {
+  text-align: center;
+}
+
+.employee-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.employee-search-input {
+  max-width: 250px;
+}
